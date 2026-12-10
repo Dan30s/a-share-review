@@ -1,5 +1,14 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>盘前简报 2026-12-01</title><style>
-:root{--up:#d93a3a;--down:#17945f;--mut:#8a8f98;--ink:#14171c;--line:#eef0f3;--gold:#b8860b}
+html{scroll-padding-top:56px}
+.chapnav{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.chapnav::-webkit-scrollbar{display:none}
+.chapnav a{flex:0 0 auto;font-size:11.5px;color:#5b626e;background:#fff;border:1px solid var(--line);
+border-radius:99px;padding:4px 10px;text-decoration:none;white-space:nowrap}
+.totop{position:fixed;right:14px;bottom:78px;width:38px;height:38px;border-radius:50%;background:#1b1f27e6;
+color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;text-decoration:none;
+box-shadow:0 6px 18px #0003;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.totop.on{opacity:1;pointer-events:auto}
+:root{--up:#d93a3a;--down:#17945f;--mut:#6b7280;--ink:#14171c;--line:#eef0f3;--gold:#b8860b}
 *{box-sizing:border-box}
 body{margin:0;background:#f6f7f9;color:var(--ink);font:15px/1.6 -apple-system,"PingFang SC",sans-serif}
 .wrap{max-width:720px;margin:0 auto;padding:16px 16px 40px}
@@ -7,6 +16,8 @@ body{margin:0;background:#f6f7f9;color:var(--ink);font:15px/1.6 -apple-system,"P
 .hero .d{font-size:12px;letter-spacing:.1em;opacity:.7}
 .hero h1{font-size:19px;margin:6px 0 0;line-height:1.4}
 .hero .sum{font-size:13px;opacity:.85;margin-top:8px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.hero .ovline{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:13.5px;opacity:.95}
+.hero .ovline b{font-size:15px}
 .card{background:#fff;border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 2px #00000008}
 h2{font-size:14px;margin:0 0 10px;color:#39404d;display:flex;align-items:center;gap:7px}
 h2::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--gold)}
@@ -14,8 +25,8 @@ h2::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--g
 .ov{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .ov div{background:#fafbfc;border-radius:10px;padding:8px 6px;text-align:center}
 .ov .n{font-size:10.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ov .v{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums;margin-top:2px}
-.ov .p{font-size:10.5px}
+.ov .v{font-size:17px;font-weight:800;font-variant-numeric:tabular-nums;margin-top:2px;line-height:1.2}
+.ov .p{font-size:10.5px;color:var(--mut);margin-top:1px}
 .kv{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;margin-bottom:10px}
 .kv div{background:#fafbfc;border-radius:10px;padding:8px 4px}
 .kv .n{font-size:10.5px;color:var(--mut)}
@@ -57,4 +68,4 @@ padding:9px 16px;font-size:12.5px;max-width:560px;margin:0 auto}
 .nav a{color:#8a8f98;text-decoration:none;white-space:nowrap}
 .nav a.on{color:#1b1f27;font-weight:700}
 .nav a.home{color:#b8860b;font-weight:600}
-</style><link rel="manifest" href="/a-share-review/manifest.webmanifest"><meta name="theme-color" content="#1b1f27"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="A股复盘"><link rel="apple-touch-icon" href="/a-share-review/icon-192.png"></head><body><div class="nav"><a class="home" href="../../index.html">⌂ 首页</a><a class="on" href="../../pre/index.html">盘前简报</a></div><div class="wrap"><div class="hero"><div class="d">盘前简报 · 2026-12-01 周二</div><h1>盘前简报</h1><div class="sum"><span>消息 0 条</span><span>利好公告 0</span><span>利空公告 0</span></div></div><div class="card"><h2>昨日回看</h2><div class="kv"><div><div class="n">情绪</div><div class="v">94.1</div></div><div><div class="n">阶段</div><div class="v" style="font-size:14px">高潮</div></div><div><div class="n">涨停</div><div class="v up">417</div></div><div><div class="n">最高板</div><div class="v">6</div></div></div><div class="note" style="margin-bottom:8px">创业板 +11.61%、科创50 +15.07%、417 家涨停、中位数 +6.90%——这是历史级别的一天，而上证 +3.73% 反而是全场最弱的指数</div><div class="watch"><b>417 家涨停之后的首板晋级率</b><br><span class="note">验证：今日首板 388 家，明日若晋级 60 家以上（约 15%），说明行情能延续两天以上；低于 30 家说明是一次性脉冲</span></div><div class="watch"><b>科创50 单日 +15.07% 之后会不会回吐</b><br><span class="note">验证：这种涨幅通常是情绪极点，明日若低开高走继续红盘说明资金认可；低开后翻绿则要防高位回落</span></div><div class="watch"><b>成交量能不能维持在 9000 亿以上</b><br><span class="note">验证：今日 9297.8 亿是这轮最大量，明日若缩到 7000 亿以下，说明增量资金只是一日游</span></div></div><div class="card"><h2>盘前预判</h2><div class="empty">数据版不含预判，8:30 由人工补充。</div></div><div class="note" style="padding:0 4px">消息来自新浪 7×24 与同花顺，按关键词加权排序；公告来自东方财富，利好/利空由标题关键词判定，可能有误判。仅供个人研究。</div></div></body></html>
+</style><link rel="manifest" href="/a-share-review/manifest.webmanifest"><meta name="theme-color" content="#1b1f27"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="A股复盘"><link rel="apple-touch-icon" href="/a-share-review/icon-192.png"></head><body><div class="nav"><a class="home" href="../../index.html">⌂ 首页</a><a class="on" href="../../pre/index.html">盘前简报</a></div><div class="wrap"><div class="hero"><div class="d">盘前简报 · 2026-12-01 周二</div><h1>盘前简报</h1><div class="sum"><span>消息 0 条</span><span>利好公告 0</span><span>利空公告 0</span></div></div><div class="chapnav"><a href="#s1">昨日</a><a href="#s2">预判</a></div><div class="card" id="s1"><h2>昨日回看</h2><div class="kv"><div><div class="n">情绪</div><div class="v">94.1</div></div><div><div class="n">阶段</div><div class="v" style="font-size:14px">高潮</div></div><div><div class="n">涨停</div><div class="v up">417</div></div><div><div class="n">最高板</div><div class="v">6</div></div></div><div class="note" style="margin-bottom:8px">创业板 +11.61%、科创50 +15.07%、417 家涨停、中位数 +6.90%——这是历史级别的一天，而上证 +3.73% 反而是全场最弱的指数</div><div class="watch"><b>417 家涨停之后的首板晋级率</b><br><span class="note">验证：今日首板 388 家，明日若晋级 60 家以上（约 15%），说明行情能延续两天以上；低于 30 家说明是一次性脉冲</span></div><div class="watch"><b>科创50 单日 +15.07% 之后会不会回吐</b><br><span class="note">验证：这种涨幅通常是情绪极点，明日若低开高走继续红盘说明资金认可；低开后翻绿则要防高位回落</span></div><div class="watch"><b>成交量能不能维持在 9000 亿以上</b><br><span class="note">验证：今日 9297.8 亿是这轮最大量，明日若缩到 7000 亿以下，说明增量资金只是一日游</span></div></div><div class="card" id="s2"><h2>盘前预判</h2><div class="empty">数据版不含预判，8:30 由人工补充。</div></div><div class="note" style="padding:0 4px">消息来自新浪 7×24 与同花顺，按关键词加权排序；公告来自东方财富，利好/利空由标题关键词判定，可能有误判。仅供个人研究。</div></div><a class="totop" href="#" aria-label="回到顶部">↑</a><script>var b=document.querySelector(".totop");addEventListener("scroll",function(){b.classList.toggle("on",scrollY>600)},{passive:true});b.addEventListener("click",function(e){e.preventDefault();scrollTo({top:0,behavior:"smooth"})});</script></body></html>
